@@ -94,3 +94,9 @@ Si votre marque a un ton précis ou des mentions obligatoires, désactivez-les e
 3. Une campagne, deux ou trois groupes d'annonces, une intention par groupe.
 4. Enchère fixe, budget de test défini à l'avance.
 5. Améliorations créatives vérifiées.
+
+## Pour aller plus loin
+
+- [Ciblage ChatGPT Ads : comment l'annonce est déclenchée selon la conversation](/blog/ciblage-chatgpt-ads-conversations)
+- [ChatGPT Ads : 8 erreurs à éviter pour un premier test](/blog/chatgpt-ads-erreurs-premier-test)
+- [Checklist avant de lancer ChatGPT Ads (flux, pixel, consentement, budget)](/blog/checklist-lancement-chatgpt-ads)

@@ -50,3 +50,9 @@ Concrètement, votre bannière cookies (CMP) doit transmettre à Google le choix
 ## La routine de contrôle
 
 Une fois tout en place, un contrôle mensuel suffit : comparer les ventes Google Ads avec le back-office, vérifier le diagnostic des conversions dans Google Ads, et tester un achat après chaque mise à jour importante du site. Un tracking qui casse sans que personne ne s'en rende compte, c'est plusieurs semaines d'optimisation perdues.
+
+## Pour aller plus loin
+
+- [Conversions améliorées Google Ads : l'activer pas à pas](/blog/conversions-ameliorees-google-ads)
+- [Attribution : pourquoi chaque plateforme s'attribue la même vente](/blog/attribution-chaque-plateforme-meme-vente)
+- [Pixel Meta + API Conversions : bien mesurer ses ventes en e-commerce](/blog/pixel-meta-api-conversions-ecommerce)

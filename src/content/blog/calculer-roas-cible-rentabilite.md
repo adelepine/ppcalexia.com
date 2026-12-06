@@ -62,3 +62,9 @@ Si vos clients recommandent souvent, une première commande à l'équilibre peut
 4. Séparez les familles de produits dont les marges sont trop différentes.
 
 Si vos campagnes affichent un bon ROAS mais que votre compte bancaire ne suit pas, c'est souvent ici que ça se joue. D'autres pistes dans [les 7 raisons pour lesquelles Google Ads n'est pas rentable](/blog/google-ads-pas-rentable-causes).
+
+## Pour aller plus loin
+
+- [Valeur de conversion basée sur la marge : piloter Google Ads au profit, pas au chiffre d'affaires](/blog/valeur-de-conversion-basee-sur-la-marge)
+- [MER et ROAS blended : la métrique qui évite de se tromper entre plateformes](/blog/mer-roas-blended)
+- [Les 10 KPI à suivre pour piloter ses publicités e-commerce (tableau de bord type)](/blog/kpi-publicites-ecommerce-tableau-de-bord)

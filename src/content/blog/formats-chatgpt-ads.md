@@ -72,3 +72,8 @@ Pour la plupart des e-commerces que j'accompagne, l'ordre logique est : **répon
 Dans ChatGPT, l'utilisateur ne scrolle pas un fil d'actualité. Il lit une réponse. Votre image doit donc être **lisible en petit et compréhensible sans texte** : un produit sur fond propre, un bénéfice visible.
 
 Évitez les visuels chargés de texte et de promotions criardes : ils détonnent dans l'interface et n'inspirent pas confiance.
+
+## Pour aller plus loin
+
+- [Ciblage ChatGPT Ads : comment l'annonce est déclenchée selon la conversation](/blog/ciblage-chatgpt-ads-conversations)
+- [Quels produits et secteurs conviennent à ChatGPT Ads (et lesquels éviter)](/blog/secteurs-produits-chatgpt-ads)

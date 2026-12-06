@@ -40,3 +40,9 @@ Google Ads amène du trafic. Transformer ce trafic en ventes, c'est le rôle du 
 ## Par quoi commencer
 
 Dans l'ordre : le tracking (cause 2), le ROAS cible (cause 1), puis la séparation de la marque (cause 3). Ces trois vérifications prennent peu de temps et changent souvent complètement la lecture des résultats. Pour aller plus loin, voici [ma checklist d'audit complète](/blog/audit-google-ads-ecommerce).
+
+## Pour aller plus loin
+
+- [Campagne de marque Google Ads : faut-il la garder en e-commerce ?](/blog/campagne-de-marque-google-ads-ecommerce)
+- [Incrémentalité : comment savoir si Google Ads apporte de vraies ventes en plus](/blog/incrementalite-google-ads)
+- [Mots-clés négatifs Shopping : la liste de départ pour un e-commerce](/blog/mots-cles-negatifs-shopping-ecommerce)

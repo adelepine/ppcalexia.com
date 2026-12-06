@@ -45,3 +45,9 @@ Tout le reste dépend de cette partie. Si les conversions sont fausses, l'algori
 ## Par où commencer
 
 Si vous ne deviez vérifier que trois points, ce seraient le 1, le 2 et le 11. Des conversions justes et un objectif de ROAS basé sur la marge règlent à eux seuls une bonne partie des problèmes de rentabilité que je rencontre.
+
+## Pour aller plus loin
+
+- [Pourquoi vos pages produit font perdre du budget Google Ads (et comment les corriger)](/blog/pages-produit-budget-google-ads-perdu)
+- [Alertes automatiques Google Ads : 5 règles pour ne plus perdre de budget en silence](/blog/alertes-automatiques-google-ads)
+- [Termes de recherche Google Ads : les analyser en 20 minutes par semaine](/blog/termes-de-recherche-google-ads-analyse)

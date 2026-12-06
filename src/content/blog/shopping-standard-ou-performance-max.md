@@ -44,3 +44,9 @@ La bonne façon de les combiner, c'est de **leur attribuer des produits différe
 3. J'utilise Shopping standard en complément, sur des produits précis, quand j'ai besoin de plus de contrôle.
 
 Il n'y a pas de réponse universelle. Le bon choix dépend de votre volume, de votre catalogue et de vos marges.
+
+## Pour aller plus loin
+
+- [Demand Gen ou Performance Max : quand utiliser quoi](/blog/demand-gen-ou-performance-max)
+- [Exclusions de marque dans Performance Max : pourquoi et comment les activer](/blog/exclusions-de-marque-performance-max)
+- [Acquisition de nouveaux clients dans Performance Max : réglage et limites](/blog/nouveaux-clients-performance-max)

@@ -1,14 +1,25 @@
 ---
 import Base from '../../layouts/Base.astro';
 import '../../styles/blog.css';
+import { isLive } from '../../lib/published.mjs';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
-  const articles = await getCollection('blog', ({ data }) => !data.brouillon);
+  const articles = await getCollection('blog', ({ data }) => isLive(data.date, data.brouillon));
   return articles.map((article) => ({ params: { slug: article.id }, props: { article } }));
 }
 
 const { article } = Astro.props;
+const allLive = (await getCollection('blog', ({ data }) => isLive(data.date, data.brouillon))).filter((a) => a.id !== article.id);
+// Articles liés : même catégorie d'abord, puis autres catégories, du plus récent au plus ancien
+const byRecent = (a, b) => b.data.date.valueOf() - a.data.date.valueOf();
+const sameCat = allLive.filter((a) => a.data.categorie === article.data.categorie).sort(byRecent);
+const otherCat = allLive.filter((a) => a.data.categorie !== article.data.categorie).sort(byRecent);
+const related = [...sameCat.slice(0, 3), ...otherCat.slice(0, 1)].slice(0, 4);
+// FAQ → données structurées (si la section « Questions fréquentes » existe)
+const faqMatch = (article.body ?? '').match(/##\s+Questions fréquentes\s*\n([\s\S]*?)(?=\n##\s(?!#)|$)/i);
+const clean = (t: string) => t.replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+const faq = faqMatch ? [...faqMatch[1].matchAll(/###\s+(.+?)\n([\s\S]*?)(?=\n###\s|$)/g)].map((m) => ({ q: clean(m[1]), a: clean(m[2]) })).filter((x) => x.q && x.a) : [];
 const { Content } = await render(article);
 const { title, description, date, updated, categorie } = article.data;
 const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -27,10 +38,29 @@ const schema = {
   mainEntityOfPage: url,
   author: { '@type': 'Person', name: 'Alexia Delépine', url: 'https://ppcalexia.com' },
   publisher: { '@type': 'Organization', name: 'PPC Alexia', url: 'https://ppcalexia.com' },
+  articleSection: categorie,
+  wordCount: words,
 };
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://ppcalexia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://ppcalexia.com/blog' },
+    { '@type': 'ListItem', position: 3, name: title, item: url },
+  ],
+};
+const faqSchema = faq.length ? {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })),
+} : null;
 ---
 <Base title={`${title} | PPC Alexia`} description={description} type="article" schema={schema}>
   <meta slot="head" property="article:published_time" content={date.toISOString()} />
+  <meta slot="head" property="article:modified_time" content={(updated ?? date).toISOString()} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
+  {faqSchema && <script slot="head" type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   <main>
     <section class="b-hero">
       <div class="b-wrap b-narrow">
@@ -62,6 +92,20 @@ const schema = {
             <p>Audit Google Ads offert : 15 minutes, sans engagement, avec des quick wins concrets.</p>
             <a class="b-btn" target="_blank" rel="noopener noreferrer" href="https://calendly.com/alexia-delepine/rencontrer-un-consultant-make-sense-a">Réserver mon audit →</a>
           </aside>
+        )}
+        {related.length > 0 && (
+          <section class="b-related" aria-labelledby="related-title">
+            <h2 id="related-title">Articles liés</h2>
+            <div class="b-list">
+              {related.map((a) => (
+                <a class="b-card" href={`/blog/${a.id}`}>
+                  {a.data.categorie && <span class="b-cat">{a.data.categorie}</span>}
+                  <h3>{a.data.title}</h3>
+                  <span class="b-more">Lire l'article →</span>
+                </a>
+              ))}
+            </div>
+          </section>
         )}
         <a class="b-back" href="/blog">← Tous les articles</a>
       </div>

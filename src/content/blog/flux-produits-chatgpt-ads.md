@@ -76,3 +76,8 @@ Selon votre stack :
 - **Catalogue maison** : un export programmé par votre développeur, à partir du flux Google existant.
 
 Dans les deux cas, le travail de fond (titres, descriptions, exclusions) reste le même que pour Google. Si votre flux Merchant Center est déjà optimisé, vous avez fait 80 % du chemin. S'il ne l'est pas, c'est le moment : vous gagnerez sur les deux canaux. Pour les produits refusés côté Google, voyez [les causes de refus Merchant Center](/blog/merchant-center-produits-refuses).
+
+## Pour aller plus loin
+
+- [Être recommandé par ChatGPT Shopping : optimiser ses fiches produit](/blog/chatgpt-shopping-optimiser-fiches-produit)
+- [Étiquettes personnalisées Merchant Center : segmenter son catalogue par marge et par rotation](/blog/etiquettes-personnalisees-merchant-center)

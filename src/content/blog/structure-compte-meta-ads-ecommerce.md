@@ -54,3 +54,9 @@ Dans le gestionnaire d'événements, la **qualité de correspondance des événe
 ## Google et Meta, deux rôles différents
 
 Google capte une demande existante : les gens cherchent votre produit. Meta crée la demande : il montre votre produit à des gens qui ne le cherchaient pas encore. Les deux se complètent. Si votre Google Ads plafonne alors que vos campagnes sont bien optimisées, c'est souvent le signe qu'il faut créer plus de demande en amont.
+
+## Pour aller plus loin
+
+- [Advantage+ Shopping : le guide pour e-commerçants](/blog/advantage-plus-shopping-guide)
+- [Audiences Meta en 2026 : broad, lookalike ou intérêts ?](/blog/audiences-meta-ads-2026)
+- [Quel budget Meta Ads pour un e-commerce ? Méthode de calcul](/blog/budget-meta-ads-ecommerce)

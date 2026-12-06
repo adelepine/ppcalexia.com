@@ -79,3 +79,8 @@ Pour respecter le RGPD et les recommandations de la CNIL sur les cookies publici
 | Ciblage contextuel | Oui | Oui |
 | Ciblage géographique | Oui | Oui |
 | Ads Manager en libre-service | Oui | Oui, pour les annonceurs éligibles |
+
+## Pour aller plus loin
+
+- [Meta Ads et consentement RGPD : ce que vous devez configurer](/blog/meta-ads-consentement-rgpd)
+- [Quels produits et secteurs conviennent à ChatGPT Ads (et lesquels éviter)](/blog/secteurs-produits-chatgpt-ads)

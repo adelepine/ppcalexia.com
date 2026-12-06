@@ -98,3 +98,8 @@ C'est la même discipline que pour tester des créas sur Meta. Sans elle, vous n
 | Description | Une preuve + une réassurance, ton factuel |
 | Image | Produit seul, sans texte, lisible en petit |
 | Page | Fiche produit ou catégorie précise, jamais l'accueil |
+
+## Pour aller plus loin
+
+- [ChatGPT Ads : 8 erreurs à éviter pour un premier test](/blog/chatgpt-ads-erreurs-premier-test)
+- [Quels produits et secteurs conviennent à ChatGPT Ads (et lesquels éviter)](/blog/secteurs-produits-chatgpt-ads)

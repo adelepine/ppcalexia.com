@@ -56,3 +56,9 @@ Vous n'avez pas besoin d'un développeur pour tout ça. Trois options :
 ## Par où commencer
 
 Commencez par les produits qui génèrent le plus de chiffre d'affaires, puis par ceux qui n'ont presque pas d'impressions. Les premiers rapportent vite, les seconds cachent souvent un problème de titre ou d'attributs manquants. Et avant tout, vérifiez qu'aucun produit n'est bloqué : [voir les causes de refus les plus fréquentes](/blog/merchant-center-produits-refuses).
+
+## Pour aller plus loin
+
+- [Étiquettes personnalisées Merchant Center : segmenter son catalogue par marge et par rotation](/blog/etiquettes-personnalisees-merchant-center)
+- [Promotions Merchant Center : afficher ses offres dans Google Shopping](/blog/promotions-merchant-center)
+- [Être recommandé par ChatGPT Shopping : optimiser ses fiches produit](/blog/chatgpt-shopping-optimiser-fiches-produit)

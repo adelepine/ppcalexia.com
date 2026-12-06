@@ -48,3 +48,9 @@ Consultez-les au moins une fois par mois. Si une grosse part du budget part sur 
 Performance Max s'appuie énormément sur votre flux produit pour comprendre ce que vous vendez. Une bonne structure de campagne ne rattrapera pas des titres pauvres ou des produits refusés. Commencez par là : [les 5 règles pour les titres produits](/blog/titres-produits-google-shopping).
 
 Et si vous hésitez encore entre Performance Max et Shopping standard, j'en parle dans [ce comparatif](/blog/shopping-standard-ou-performance-max).
+
+## Pour aller plus loin
+
+- [Asset groups Performance Max : combien en créer et comment les découper par marge](/blog/asset-groups-performance-max-marge)
+- [Lire le rapport « insights » de Performance Max (et ce qu'on peut vraiment en tirer)](/blog/rapport-insights-performance-max)
+- [Exclusions de marque dans Performance Max : pourquoi et comment les activer](/blog/exclusions-de-marque-performance-max)

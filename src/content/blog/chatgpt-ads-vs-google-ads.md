@@ -74,3 +74,8 @@ Ce dernier point est souvent oublié. Si ChatGPT vous fait découvrir par de nou
 - **ChatGPT Ads** : demande en construction, pilotage par intention, mesure jeune, concurrence faible.
 
 Ce ne sont pas des concurrents dans votre plan média. Ce sont deux étapes du même parcours d'achat.
+
+## Pour aller plus loin
+
+- [ChatGPT Ads ou Meta Ads : comparatif pour un e-commerce](/blog/chatgpt-ads-ou-meta-ads)
+- [Répartir son budget entre Google, Meta et ChatGPT Ads : 3 scénarios selon la taille](/blog/repartir-budget-google-meta-chatgpt-ads)

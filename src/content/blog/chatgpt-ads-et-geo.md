@@ -63,3 +63,8 @@ Voici comment je recommande de penser les deux ensemble.
 4. **Lancez des annonces sur les intentions où vous êtes absent**, avec un budget de test défini. Voir [combien coûte ChatGPT Ads](/blog/budget-cout-chatgpt-ads).
 
 Ni la publicité ni le GEO ne suffisent seuls. La publicité vous rend visible tout de suite et vous apprend ce qui marche. Le GEO construit une présence durable que vous ne payez pas au clic.
+
+## Pour aller plus loin
+
+- [Audience de ChatGPT en France : combien de personnes touchez-vous avec ChatGPT Ads ?](/blog/audience-chatgpt-france-chatgpt-ads)
+- [Être recommandé par ChatGPT Shopping : optimiser ses fiches produit](/blog/chatgpt-shopping-optimiser-fiches-produit)

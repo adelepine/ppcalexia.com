@@ -38,3 +38,8 @@ Inutile de toucher au site pour optimiser les titres. Un **flux supplémentaire*
 ---
 
 Si vous ne savez pas par où commencer, prenez vos 20 produits qui génèrent le plus de chiffre d'affaires et réécrivez leurs titres en appliquant ces cinq règles. C'est souvent là que le gain est le plus rapide.
+
+## Pour aller plus loin
+
+- [Mots-clés négatifs Shopping : la liste de départ pour un e-commerce](/blog/mots-cles-negatifs-shopping-ecommerce)
+- [Étiquettes personnalisées Merchant Center : segmenter son catalogue par marge et par rotation](/blog/etiquettes-personnalisees-merchant-center)

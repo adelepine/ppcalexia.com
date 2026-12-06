@@ -55,3 +55,9 @@ Votre budget ne doit pas être le même toute l'année. Les périodes fortes de 
 ## En résumé
 
 Le bon budget n'est pas celui que vous pouvez vous permettre de perdre. C'est celui qui permet aux campagnes d'apprendre, calculé à partir de votre panier moyen et de votre marge, puis augmenté progressivement quand la rentabilité est prouvée.
+
+## Pour aller plus loin
+
+- [Répartir son budget entre Google, Meta et ChatGPT Ads : 3 scénarios selon la taille](/blog/repartir-budget-google-meta-chatgpt-ads)
+- [Smart Bidding : ROAS cible ou « maximiser la valeur » ? Comment choisir](/blog/smart-bidding-roas-cible-ou-maximiser-valeur)
+- [Soldes d'hiver 2027 : préparer ses campagnes Google Ads en 5 étapes](/blog/soldes-hiver-2027-google-ads)

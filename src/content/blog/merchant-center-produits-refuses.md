@@ -58,3 +58,8 @@ Un produit avec un simple avertissement reste diffusé, mais souvent moins bien.
 ## La routine à mettre en place
 
 Un coup d'œil hebdomadaire aux diagnostics de Merchant Center suffit à éviter les mauvaises surprises. Les refus arrivent souvent après une mise à jour du site, un changement de prix massif ou l'ajout d'une nouvelle collection.
+
+## Pour aller plus loin
+
+- [Étiquettes personnalisées Merchant Center : segmenter son catalogue par marge et par rotation](/blog/etiquettes-personnalisees-merchant-center)
+- [Promotions Merchant Center : afficher ses offres dans Google Shopping](/blog/promotions-merchant-center)

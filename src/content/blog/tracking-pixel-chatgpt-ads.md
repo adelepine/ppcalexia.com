@@ -82,3 +82,8 @@ Le reporting de ChatGPT Ads est encore jeune : pas de connecteur CRM natif, attr
 - [ ] Valeur de commande transmise
 - [ ] Conversions API en place avec déduplication par event_id
 - [ ] UTM sur toutes les URL de destination
+
+## Pour aller plus loin
+
+- [Mesurer ChatGPT Ads dans GA4 : UTM, source/medium et attribution](/blog/mesurer-chatgpt-ads-ga4)
+- [Checklist avant de lancer ChatGPT Ads (flux, pixel, consentement, budget)](/blog/checklist-lancement-chatgpt-ads)

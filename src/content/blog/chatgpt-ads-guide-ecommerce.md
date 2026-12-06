@@ -97,3 +97,9 @@ Le principal avantage aujourd'hui, c'est la concurrence encore faible. Le princi
 2. Créez votre compte sur ads.openai.com (devise et fuseau horaire ne sont plus modifiables ensuite).
 3. Installez le pixel avec une gestion du consentement correcte.
 4. Lancez un test limité dans le temps, avec un budget que vous acceptez de « perdre » pour apprendre. Si vous voulez en parler avant de vous lancer, [prenez rendez-vous avec moi](https://calendly.com/alexia-delepine/rencontrer-un-consultant-make-sense-a) : on fait le point sur ChatGPT Ads pour votre boutique.
+
+## Pour aller plus loin
+
+- [Audience de ChatGPT en France : combien de personnes touchez-vous avec ChatGPT Ads ?](/blog/audience-chatgpt-france-chatgpt-ads)
+- [Checklist avant de lancer ChatGPT Ads (flux, pixel, consentement, budget)](/blog/checklist-lancement-chatgpt-ads)
+- [ChatGPT Ads : faut-il y consacrer du budget dès maintenant ? Grille de décision](/blog/chatgpt-ads-faut-il-investir-grille-decision)

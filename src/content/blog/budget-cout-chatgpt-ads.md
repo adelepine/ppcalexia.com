@@ -78,3 +78,8 @@ Ce budget est un **budget d'apprentissage**. Fixez-le à l'avance, acceptez de n
 ## Et par rapport à Google Ads ?
 
 Si vous hésitez sur la répartition, mon avis est simple : ChatGPT Ads ne doit pas prendre de budget à des campagnes Google rentables. Il se finance sur une enveloppe test. Pour dimensionner votre budget Google, voyez [quel budget Google Ads pour un e-commerce](/blog/budget-google-ads-ecommerce).
+
+## Pour aller plus loin
+
+- [ChatGPT Ads : faut-il y consacrer du budget dès maintenant ? Grille de décision](/blog/chatgpt-ads-faut-il-investir-grille-decision)
+- [Répartir son budget entre Google, Meta et ChatGPT Ads : 3 scénarios selon la taille](/blog/repartir-budget-google-meta-chatgpt-ads)

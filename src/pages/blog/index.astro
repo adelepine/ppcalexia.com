@@ -1,9 +1,10 @@
 ---
 import Base from '../../layouts/Base.astro';
 import '../../styles/blog.css';
+import { isLive } from '../../lib/published.mjs';
 import { getCollection } from 'astro:content';
 
-const articles = (await getCollection('blog', ({ data }) => !data.brouillon))
+const articles = (await getCollection('blog', ({ data }) => isLive(data.date, data.brouillon)))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
 const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
