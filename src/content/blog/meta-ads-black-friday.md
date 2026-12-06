@@ -1,7 +1,7 @@
 ---
 title: "Meta Ads au Black Friday : calendrier et budget en amont"
 description: "Préparer le prochain Black Friday sur Meta Ads : rétroplanning de mars à novembre, budget en amont, créas et audiences à construire avant la période chère."
-date: 2027-03-24
+date: 2026-12-06
 categorie: "Meta Ads"
 ---
 
@@ -19,7 +19,7 @@ Voici un rétroplanning mois par mois, une méthode pour fixer votre budget en a
 
 Préparer tôt permet de tester ce qui marche quand les enchères sont encore calmes. La période de fin d'année attire beaucoup d'annonceurs sur Meta ; la concurrence pour les mêmes audiences se renforce et les coûts de diffusion ont tendance à monter. Il n'existe pas de chiffre public fiable que je citerais pour l'évolution des coûts : regardez plutôt vos propres données de l'an passé dans Ads Manager.
 
-Un test raté en avril coûte un petit budget et une leçon. Le même test raté le jour du Black Friday coûte une partie de votre année. C'est la raison de ce rétroplanning, qui part de maintenant, fin mars 2027.
+Un test raté en avril coûte un petit budget et une leçon. Le même test raté le jour du Black Friday coûte une partie de votre année. C'est la raison de ce rétroplanning, qui démarre en mars 2027, après les soldes d'hiver et la fin de l'hiver publicitaire.
 
 ## Le rétroplanning, mois par mois
 
