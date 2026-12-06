@@ -62,3 +62,15 @@
 @media (min-width:640px){.b-portrait{float:right;margin:0 0 1rem 2rem}}
 .b-meta a.b-author{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .b-meta a.b-author:hover{color:#fff}
+
+/* Filtre par thématique */
+.b-filter{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
+.b-filter[hidden],.b-count[hidden],.b-card[hidden]{display:none}
+.b-chip{font-family:var(--font-jetbrains),ui-monospace,monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:1.2px;background:#fff;color:#1d1d1f;border:1px solid rgba(0,0,0,.15);padding:.6rem .9rem;cursor:pointer;transition:background .2s,color .2s,border-color .2s;display:inline-flex;gap:.5rem;align-items:center;min-height:40px}
+.b-chip span{color:#6e6e73;font-size:.65rem}
+.b-chip:hover{border-color:#9D00FF;color:#9D00FF}
+.b-chip:focus-visible{outline:2px solid #9D00FF;outline-offset:2px}
+.b-chip[aria-pressed="true"]{background:#9D00FF;border-color:#9D00FF;color:#fff}
+.b-chip[aria-pressed="true"] span{color:rgba(255,255,255,.75)}
+.b-count{font-family:var(--font-jetbrains),ui-monospace,monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:1px;color:#6e6e73;margin:0 0 1.25rem}
+@media (max-width:767px){.b-filter{flex-wrap:nowrap;overflow-x:auto;margin-right:-1.5rem;padding-right:1.5rem;padding-bottom:.4rem;scrollbar-width:none}.b-filter::-webkit-scrollbar{display:none}.b-chip{flex:none}}

@@ -7,6 +7,10 @@ import { getCollection } from 'astro:content';
 const articles = (await getCollection('blog', ({ data }) => isLive(data.date, data.brouillon)))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
+const counts = new Map<string, number>();
+for (const a of articles) if (a.data.categorie) counts.set(a.data.categorie, (counts.get(a.data.categorie) ?? 0) + 1);
+const cats = [...counts.entries()].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'fr'));
+
 const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
 <Base
@@ -26,9 +30,16 @@ const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 
         {articles.length === 0 ? (
           <p class="b-empty">Les premiers articles arrivent bientôt.</p>
         ) : (
-          <div class="b-list">
+          <div class="b-filter" id="b-filter" role="group" aria-label="Filtrer les articles par thématique" hidden>
+            <button type="button" class="b-chip" data-cat="" aria-pressed="true">Tous <span>{articles.length}</span></button>
+            {cats.map(([c, n]) => (
+              <button type="button" class="b-chip" data-cat={c} aria-pressed="false">{c} <span>{n}</span></button>
+            ))}
+          </div>
+          <p class="b-count" id="b-count" aria-live="polite" hidden></p>
+          <div class="b-list" id="b-list">
             {articles.map((a) => (
-              <a class="b-card" href={`/blog/${a.id}`}>
+              <a class="b-card" data-cat={a.data.categorie ?? ''} href={`/blog/${a.id}`}>
                 {a.data.categorie && <span class="b-cat">{a.data.categorie}</span>}
                 <h2>{a.data.title}</h2>
                 <p>{a.data.description}</p>
@@ -41,4 +52,32 @@ const fmt = (d: Date) => d.toLocaleDateString('fr-FR', { day: 'numeric', month: 
       </div>
     </section>
   </main>
+  <script is:inline>
+    (function () {
+      var bar = document.getElementById('b-filter');
+      if (!bar) return;
+      var chips = [].slice.call(bar.querySelectorAll('.b-chip'));
+      var cards = [].slice.call(document.querySelectorAll('#b-list .b-card'));
+      var count = document.getElementById('b-count');
+      bar.hidden = false;
+      function apply(cat, push) {
+        var n = 0;
+        cards.forEach(function (c) {
+          var show = !cat || c.getAttribute('data-cat') === cat;
+          c.hidden = !show;
+          if (show) n++;
+        });
+        chips.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-cat') === (cat || ''))); });
+        count.hidden = !cat;
+        count.textContent = cat ? n + ' article' + (n > 1 ? 's' : '') + ' · ' + cat : '';
+        if (push) {
+          var u = location.pathname + (cat ? '?categorie=' + encodeURIComponent(cat) : '');
+          history.replaceState(null, '', u);
+        }
+      }
+      chips.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-cat'), true); }); });
+      var q = new URLSearchParams(location.search).get('categorie');
+      if (q && chips.some(function (b) { return b.getAttribute('data-cat') === q; })) apply(q, false);
+    })();
+  </script>
 </Base>
