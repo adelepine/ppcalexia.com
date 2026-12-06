@@ -36,7 +36,7 @@ const schema = {
   dateModified: (updated ?? date).toISOString(),
   inLanguage: 'fr-FR',
   mainEntityOfPage: url,
-  author: { '@type': 'Person', name: 'Alexia Delépine', url: 'https://ppcalexia.com' },
+  author: { '@type': 'Person', '@id': 'https://ppcalexia.com/a-propos#alexia', name: 'Alexia Delépine', jobTitle: 'Consultante SEA senior', url: 'https://ppcalexia.com/a-propos' },
   publisher: { '@type': 'Organization', name: 'PPC Alexia', url: 'https://ppcalexia.com' },
   articleSection: categorie,
   wordCount: words,
@@ -69,7 +69,7 @@ const faqSchema = faq.length ? {
         <h1>{title}</h1>
         <p class="b-lead">{description}</p>
         <div class="b-meta">
-          <span>Alexia Delépine</span>
+          <a href="/a-propos" class="b-author">Alexia Delépine</a>
           <time datetime={date.toISOString()}>{fmt(date)}</time>
           <span>{minutes} min de lecture</span>
         </div>

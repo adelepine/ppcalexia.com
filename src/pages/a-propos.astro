@@ -1,0 +1,91 @@
+---
+import Base from '../layouts/Base.astro';
+import '../styles/blog.css';
+
+const title = 'À propos : Alexia Delépine, consultante SEA senior e-commerce | PPC Alexia';
+const description = "Alexia Delépine, consultante SEA senior chez Make Sense : plus de 5 ans de Google Ads et Meta Ads pour e-commerçants, plus de 25 M€ investis. Lille et à distance.";
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    '@id': 'https://ppcalexia.com/a-propos#alexia',
+    name: 'Alexia Delépine',
+    jobTitle: 'Consultante SEA senior',
+    description: 'Consultante SEA senior spécialisée e-commerce : Google Ads, Meta Ads, Merchant Center, ChatGPT Ads.',
+    url: 'https://ppcalexia.com/a-propos',
+    image: 'https://ppcalexia.com/images/alex-900.jpg',
+    worksFor: { '@type': 'Organization', name: 'Make Sense', url: 'https://make-sense.fr' },
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'IÉSEG School of Management' },
+    homeLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: 'Lille', addressCountry: 'FR' } },
+    knowsAbout: ['Google Ads', 'Performance Max', 'Google Shopping', 'Merchant Center', 'Meta Ads', 'ChatGPT Ads', 'Google Analytics 4', 'Publicité e-commerce'],
+    sameAs: ['https://www.linkedin.com/in/alexia-delepine/', 'https://www.youtube.com/@ppcalexia'],
+  },
+};
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Accueil', item: 'https://ppcalexia.com/' },
+    { '@type': 'ListItem', position: 2, name: 'À propos', item: 'https://ppcalexia.com/a-propos' },
+  ],
+};
+---
+<Base title={title} description={description} type="website" schema={schema}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
+  <main>
+    <section class="b-hero">
+      <div class="b-wrap b-narrow">
+        <nav class="b-crumbs"><a href="/">Accueil</a> / À propos</nav>
+        <p class="b-label">// À propos</p>
+        <h1>Alexia Delépine, consultante SEA senior pour e&#8209;commerçants</h1>
+        <p class="b-lead">Après avoir piloté plus de 25 M€ de budgets Google Ads et Meta Ads en France et à l'étranger, j'ai compris une chose : les publicités ne font pas grandir une marque, la stratégie le fait.</p>
+      </div>
+    </section>
+    <section class="b-body">
+      <div class="b-wrap b-narrow">
+        <article class="b-prose">
+          <figure class="b-portrait">
+            <img src="/images/alex-600.webp" width="600" height="833" alt="Alexia Delépine, consultante SEA senior" loading="eager" />
+          </figure>
+
+          <p><strong>Je suis consultante SEA senior chez <a href="https://make-sense.fr" target="_blank" rel="noopener noreferrer">Make Sense</a>, agence Ads dédiée aux e-commerces ambitieux.</strong> J'aide les dirigeants de boutiques en ligne à passer d'un marketing réactif à une croissance structurée et rentable, sur Google Ads, Meta Ads et, depuis peu, ChatGPT Ads.</p>
+
+          <h2>En bref</h2>
+          <ul>
+            <li>Consultante SEA senior chez Make Sense, spécialisée e-commerce</li>
+            <li>Plus de 5 ans d'expérience en publicité payante</li>
+            <li>Plus de 25 M€ investis sur Google Ads et Meta Ads, en France et à l'étranger</li>
+            <li>Basée à Lille, disponible à distance partout en France</li>
+            <li>Diplômée de l'IÉSEG (Programme Grande École, master en alternance Digital Marketing &amp; E-Commerce)</li>
+          </ul>
+
+          <h2>Mon parcours</h2>
+          <p>J'ai commencé dans un environnement data science, un vrai laboratoire marketing : publicité, SEO, email, contenu, conversion. J'y ai appris qu'un bon système bat la maîtrise d'un seul canal.</p>
+          <p>J'ai ensuite rejoint Make Sense for Digital, une agence qui accompagne les e-commerces de bout en bout. Je m'y suis spécialisée dans la publicité payante : campagne après campagne, j'ai appris à tester, analyser et faire passer à l'échelle ce qui est rentable, plutôt que de simplement dépenser.</p>
+          <p>Aujourd'hui, mon approche relie stratégie, données et performance dans un seul système qui s'améliore avec le temps.</p>
+
+          <h2>Ce que je fais</h2>
+          <ul>
+            <li>Audit de comptes <a href="/blog/audit-google-ads-ecommerce">Google Ads</a> et <a href="/blog/structure-compte-meta-ads-ecommerce">Meta Ads</a>, avec des actions classées par impact</li>
+            <li>Structure <a href="/blog/structurer-performance-max-ecommerce">Performance Max</a> et Shopping, <a href="/blog/optimiser-flux-produits-merchant-center">flux Merchant Center</a></li>
+            <li>Mesure fiable : <a href="/blog/tracking-google-ads-ga4-consent-mode">GA4, Consent Mode</a>, API de conversion</li>
+            <li>Test et lancement de nouveaux canaux, dont <a href="/blog/chatgpt-ads-guide-ecommerce">ChatGPT Ads</a>, avec un budget d'apprentissage fixé à l'avance</li>
+          </ul>
+
+          <h2>Ma méthode</h2>
+          <p>Je pilote au profit, pas au chiffre d'affaires. Je calcule d'abord le <a href="/blog/calculer-roas-cible-rentabilite">ROAS cible à partir de votre marge</a>, je vérifie que le suivi des ventes est fiable, puis je m'occupe des enchères et des créas. Quand une donnée n'existe pas encore, c'est le cas de ChatGPT Ads, je le dis plutôt que d'inventer un chiffre.</p>
+
+          <h2>Où me retrouver</h2>
+          <p>Je partage mes analyses sur <a href="https://www.linkedin.com/in/alexia-delepine/" target="_blank" rel="noopener noreferrer">LinkedIn</a> et sur <a href="https://www.youtube.com/@ppcalexia" target="_blank" rel="noopener noreferrer">YouTube</a>. Sur ce <a href="/blog">blog</a>, je publie trois articles par semaine : guides pratiques, calculs et checklists pour e-commerçants.</p>
+        </article>
+        <aside class="b-cta">
+          <h2>Vous voulez que je regarde votre compte ?</h2>
+          <p>Audit Google Ads offert : 15 minutes, sans engagement, avec des quick wins concrets.</p>
+          <a class="b-btn" target="_blank" rel="noopener noreferrer" href="https://calendly.com/alexia-delepine/rencontrer-un-consultant-make-sense-a">Réserver mon audit →</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+</Base>
