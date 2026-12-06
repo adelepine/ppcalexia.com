@@ -78,6 +78,5 @@ Non, mais Meta voit moins de conversions. Il optimise sur moins de données, ce 
 
 ## À lire aussi
 
-- [ChatGPT Ads en France : ce que le RGPD change](/blog/chatgpt-ads-france-rgpd) : même sujet, côté ChatGPT Ads.
 - [Structure de compte Meta Ads](/blog/structure-compte-meta-ads-ecommerce) : l'architecture sur laquelle repose la mesure.
 - [Attribution : pourquoi chaque plateforme s'attribue la même vente](/blog/attribution-chaque-plateforme-meme-vente) : un autre effet d'une mesure partielle.

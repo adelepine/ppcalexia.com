@@ -56,7 +56,7 @@ C'est la vraie rupture avec Google Ads. **Il n'y a pas de mots-clés.** ChatGPT 
 
 La pertinence est ensuite évaluée à partir de plusieurs signaux : la conversation, votre titre, votre description et le contenu de votre page de destination.
 
-En France et dans tout l'Espace économique européen, **les annonces ne sont pas personnalisées** : pas de ciblage sur l'historique ou la mémoire de l'utilisateur, pas d'audiences personnalisées. Le ciblage est purement contextuel et géographique. J'y reviens dans [l'article dédié au RGPD](/blog/chatgpt-ads-france-rgpd).
+En France et dans tout l'Espace économique européen, **les annonces ne sont pas personnalisées** : pas de ciblage sur l'historique ou la mémoire de l'utilisateur, pas d'audiences personnalisées. Le ciblage est purement contextuel et géographique.
 
 ## Les enchères et le budget
 

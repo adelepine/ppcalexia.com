@@ -49,7 +49,7 @@ Le tracking est le bloc qui décide de tout le reste. Selon la documentation, il
 3. Valeur de commande transmise avec l'événement.
 4. Conversions API en place si possible, avec le même identifiant d'événement côté navigateur et côté serveur pour éviter les doublons.
 5. **Consentement initialisé sur « refusé »**, et passé à « accepté » uniquement quand le visiteur accepte les cookies publicitaires.
-6. Bandeau cookies et politique de confidentialité à jour. Pour le cadre légal, lisez [ChatGPT Ads et RGPD](/blog/chatgpt-ads-france-rgpd).
+6. Bandeau cookies et politique de confidentialité à jour. Pour le cadre légal, voyez [le guide complet ChatGPT Ads](/blog/chatgpt-ads-guide-ecommerce).
 
 Si votre mesure Google est déjà solide, la logique est la même que pour [Google Ads, GA4 et Consent Mode v2](/blog/tracking-google-ads-ga4-consent-mode). Sinon, commencez par là.
 

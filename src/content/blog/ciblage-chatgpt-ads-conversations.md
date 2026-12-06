@@ -44,7 +44,7 @@ Le ciblage se joue à trois niveaux, que je résume ainsi :
 
 1. **Géographie** (campagne) : pays, puis régions, villes ou codes postaux selon disponibilité. Pour les campagnes basées sur un flux produits, le ciblage est uniquement national (voir [flux produits ChatGPT Ads](/blog/flux-produits-chatgpt-ads)).
 2. **Plateforme** (campagne) : d'après la documentation développeur, trois groupes d'inventaire existent : application iOS, application Android et web (ordinateur et navigateur mobile). Par défaut, tout est inclus.
-3. **Audiences** : listes clients et prospects, utilisables en inclusion ou exclusion. **Pas en France** : les audiences personnalisées ne sont pas disponibles pour l'Espace économique européen, ni les annonces personnalisées ([détails RGPD](/blog/chatgpt-ads-france-rgpd)).
+3. **Audiences** : listes clients et prospects, utilisables en inclusion ou exclusion. **Pas en France** : les audiences personnalisées ne sont pas disponibles pour l'Espace économique européen, ni les annonces personnalisées ().
 
 Ces réglages se combinent : respecter l'un n'annule pas les autres. Ils sont décrits dans [la documentation OpenAI sur le ciblage](https://learn.chatgpt.com/ads/campaign-targeting), qui évolue vite. Vérifiez ce que votre Ads Manager propose réellement.
 

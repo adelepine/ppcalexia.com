@@ -7,7 +7,7 @@ categorie: "ChatGPT Ads"
 
 ChatGPT Ads convient d'abord aux produits de consommation courante qui demandent un petit temps de réflexion : équipement, décoration, cosmétique non médicale, cadeaux, voyage, formation. Il convient mal aux catégories interdites ou restreintes par OpenAI (santé, alcool, jeux d'argent, tabac, cannabis, contenus pour adultes, politique), et je déconseille les produits à très faible marge ou achetés par réflexe.
 
-Une partie de cet article repose sur la politique publicitaire d'OpenAI, qui est précise (le cadre général est dans [le guide complet ChatGPT Ads](/blog/chatgpt-ads-guide-ecommerce), les règles européennes dans [l'article RGPD](/blog/chatgpt-ads-france-rgpd)). L'autre partie, l'adéquation produit, relève de mon jugement : il n'existe pas encore de données publiques sur la performance par secteur.
+Une partie de cet article repose sur la politique publicitaire d'OpenAI, qui est précise (le cadre général est dans [le guide complet ChatGPT Ads](/blog/chatgpt-ads-guide-ecommerce)). L'autre partie, l'adéquation produit, relève de mon jugement : il n'existe pas encore de données publiques sur la performance par secteur.
 
 **En bref :**
 
@@ -37,7 +37,6 @@ Les règles s'appliquent à tout : textes, images et pages de destination. Une a
 | Services financiers et juridiques | Restreint, sur approbation préalable |
 | Allégations de bien-être non étayées (détox, pilules minceur) | Interdit |
 
-Un point que je nuance par rapport à mon article sur le RGPD, où j'écrivais que les compléments alimentaires étaient bloqués : la politique actuelle interdit les compléments présentés avec des allégations santé non étayées, mais indique que le bien-être général peut être autorisé quand aucune allégation médicale n'est faite (nutrition générale, compléments largement vendus par de grandes enseignes). La frontière reste floue. Relisez la politique pour votre catégorie.
 
 Les placements ont aussi des limites : les conversations sensibles (santé personnelle, détresse, difficultés financières) ne reçoivent pas d'annonce. Si votre produit est acheté dans ces moments-là, vous aurez moins d'occasions.
 
