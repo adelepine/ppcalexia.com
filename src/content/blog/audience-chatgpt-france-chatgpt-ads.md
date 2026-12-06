@@ -5,7 +5,7 @@ date: 2026-12-16
 categorie: "ChatGPT Ads"
 ---
 
-Selon Médiamétrie, près de 45 millions de Français ont utilisé une IA conversationnelle en septembre 2026, et OpenAI (l'éditeur de ChatGPT) réunit en moyenne 10,2 millions de visiteurs par jour. Mais ce n'est pas votre audience publicitaire. Seuls les utilisateurs des offres Free et Go voient des annonces , dans certaines conversations seulement, et personne ne publie aujourd'hui la part exacte de ce public.
+Selon Médiamétrie, près de 45 millions de Français ont utilisé une IA conversationnelle en septembre 2026, et OpenAI (l'éditeur de ChatGPT) réunit en moyenne 10,2 millions de visiteurs par jour. Mais ce n'est pas votre audience publicitaire. Seuls les utilisateurs des offres Free et Go voient des annonces, dans certaines conversations seulement, et personne ne publie aujourd'hui la part exacte de ce public.
 
 Pour un e-commerçant, la bonne question n'est donc pas « combien de Français utilisent ChatGPT ? » mais « combien de conversations utiles pour ma boutique peuvent afficher une annonce, selon [le ciblage par conversation](/blog/ciblage-chatgpt-ads-conversations) ? ». Cette deuxième réponse n'existe pas encore en données publiques.
 
