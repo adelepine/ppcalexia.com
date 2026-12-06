@@ -3,6 +3,7 @@ title: "ChatGPT Ads en France : ce que le RGPD change pour les annonceurs"
 description: "Pas d'annonces personnalisées, pas d'audiences, secteurs restreints, consentement du pixel : ce qui distingue ChatGPT Ads en France et en Europe, et comment s'adapter."
 date: 2026-10-07
 categorie: "ChatGPT Ads"
+brouillon: true
 ---
 
 La plupart des contenus sur ChatGPT Ads viennent des États-Unis, où la plateforme est ouverte depuis plus longtemps et où les règles ne sont pas les mêmes. En France et dans l'Espace économique européen (EEE), plusieurs fonctionnalités sont absentes ou limitées. Mieux vaut le savoir avant de construire sa stratégie.
